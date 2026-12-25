@@ -50,6 +50,7 @@ Tools
 =====
 
 * https://pypi.org/project/youtube-thumbnail-generator/
+* https://allsvgicons.com
 
 Running WhisperX offline
 ------------------------
